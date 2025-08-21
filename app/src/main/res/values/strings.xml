@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ThredExample</string>
+    <string name="hilo_ejemplo">Hilo ejecutor</string>
+    <string name="hilo_ejecutado">Hilo Ejecutado</string>
+</resources>
